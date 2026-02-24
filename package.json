@@ -1,0 +1,21 @@
+{
+  "name": "rollup-plugin-sbom-dynamic-import-issue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "rollup -c rollup.config.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup": "^4.59.0",
+    "rollup-plugin-sbom": "^3.0.5-next.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.996.0"
+  },
+  "type": "module"
+}
